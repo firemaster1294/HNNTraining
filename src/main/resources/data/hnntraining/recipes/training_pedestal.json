@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["ODO", "PEP", "PPP"],
+  "key": {
+    "O": {"item": "minecraft:obsidian"},
+    "D": {"item": "minecraft:diamond"},
+    "P": {"item": "minecraft:polished_blackstone"},
+    "E": {"item": "minecraft:ender_eye"}
+  },
+  "result": {"item": "hnntraining:training_pedestal"}
+}

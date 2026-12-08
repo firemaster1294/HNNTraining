@@ -1,0 +1,469 @@
+{
+  "source_enemy_model": "twilightforest:helmet_crab",
+  "waves": [
+    {
+      "trigger": "after",
+      "delay": 40,
+      "enemies": [
+        {
+          "enemy": "twilightforest:helmet_crab",
+          "health_multiplier": 1.0,
+          "amount": 3,
+          "chance": 1.0,
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "trigger": "after",
+      "delay": 60,
+      "enemies": [
+        {
+          "enemy": "twilightforest:helmet_crab",
+          "health_multiplier": 1.05,
+          "amount": 3,
+          "chance": 1.0,
+          "delay": 0
+        }
+      ]
+    },
+    {
+      "trigger": "after",
+      "delay": 60,
+      "enemies": [
+        {
+          "enemy": "twilightforest:helmet_crab",
+          "health_multiplier": 1.1,
+          "amount": 4,
+          "chance": 1.0,
+          "delay": 0
+        }
+      ]
+    }
+  ],
+  "tiers": {
+    "faulty": {
+      "waves": [
+        {
+          "trigger": "after",
+          "delay": 40,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.0,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.05,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.1,
+              "amount": 4,
+              "chance": 1.0,
+              "delay": 0
+            }
+          ]
+        }
+      ]
+    },
+    "basic": {
+      "waves": [
+        {
+          "trigger": "after",
+          "delay": 40,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.2,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.25,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0
+            },
+            {
+              "enemy": "twilightforest:pinch_beetle",
+              "health_multiplier": 1.25,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.3,
+              "amount": 4,
+              "chance": 1.0,
+              "delay": 0
+            },
+            {
+              "enemy": "twilightforest:pinch_beetle",
+              "health_multiplier": 1.3,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.35,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0
+            },
+            {
+              "enemy": "twilightforest:pinch_beetle",
+              "health_multiplier": 1.35,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 20
+            },
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 3.2,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 40
+            }
+          ]
+        }
+      ]
+    },
+    "advanced": {
+      "waves": [
+        {
+          "trigger": "after",
+          "delay": 40,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.4,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.4,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.45,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.45,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "with",
+          "delay": 100,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.5,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.5,
+              "amount": 2,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.55,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.55,
+              "amount": 2,
+              "chance": 1.0,
+              "delay": 20
+            },
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 3.6,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 40,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                },
+                {
+                  "effect": "minecraft:regeneration",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "superior": {
+      "allowAbort": false,
+      "waves": [
+        {
+          "trigger": "after",
+          "delay": 40,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.6,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.6,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.65,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.65,
+              "amount": 2,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "with",
+          "delay": 100,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.7,
+              "amount": 4,
+              "chance": 1.0,
+              "delay": 0,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                },
+                {
+                  "effect": "minecraft:strength",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.7,
+              "amount": 2,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "after",
+          "delay": 60,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.75,
+              "amount": 4,
+              "chance": 1.0,
+              "delay": 0,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                },
+                {
+                  "effect": "minecraft:strength",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.75,
+              "amount": 2,
+              "chance": 1.0,
+              "delay": 20
+            }
+          ]
+        },
+        {
+          "trigger": "with",
+          "delay": 100,
+          "enemies": [
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 1.8,
+              "amount": 3,
+              "chance": 1.0,
+              "delay": 0,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                },
+                {
+                  "effect": "minecraft:strength",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            },
+            {
+              "enemy": "twilightforest:swarm_spider",
+              "health_multiplier": 1.8,
+              "amount": 2,
+              "chance": 1.0,
+              "delay": 20
+            },
+            {
+              "enemy": "twilightforest:helmet_crab",
+              "health_multiplier": 4.1,
+              "amount": 1,
+              "chance": 1.0,
+              "delay": 40,
+              "potion_effects": [
+                {
+                  "effect": "minecraft:speed",
+                  "amplifier": 0,
+                  "duration": -1
+                },
+                {
+                  "effect": "minecraft:strength",
+                  "amplifier": 0,
+                  "duration": -1
+                },
+                {
+                  "effect": "minecraft:regeneration",
+                  "amplifier": 0,
+                  "duration": -1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

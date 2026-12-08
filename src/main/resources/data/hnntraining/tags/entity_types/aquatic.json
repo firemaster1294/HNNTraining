@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cod",
+    "minecraft:salmon",
+    "minecraft:tropical_fish",
+    "minecraft:pufferfish",
+    "minecraft:squid",
+    "minecraft:glow_squid",
+    "minecraft:guardian",
+    "minecraft:elder_guardian",
+    "minecraft:dolphin",
+    "minecraft:axolotl",
+    "minecraft:drowned",
+    {
+      "id": "#minecraft:aquatic",
+      "required": false
+    }
+  ]
+}
